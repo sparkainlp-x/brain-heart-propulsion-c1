@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Brain heart propulsion c1 (classical toy, synthetic)"
+type: software
+authors:
+  - family-names: "Brisson"
+    given-names: "Jean-François"
+    orcid: "https://orcid.org/0009-0000-9778-5374"
+    affiliation: "Spark AI NLP, Fredericton, New Brunswick, Canada"
+repository-code: "https://github.com/sparkainlp-x/brain-heart-propulsion-c1"
+version: 0.1.0
+license: AGPL-3.0-only
+abstract: "A careful pretend model, not medical advice. Software-only C1 integration of synthetic brain and propulsion models. Classical toy. Zero external replication so far. FAILs and negative results are kept in the repository."
+keywords:
+  - "synthetic"
+  - "classical-toy"
+  - "negative-results"
+  - "reproducible"
+  - "zero-external-replication"
